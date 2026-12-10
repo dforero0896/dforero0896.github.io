@@ -588,6 +588,18 @@
     "parent": null
   },
   {
+    "name": "jztree",
+    "description": "A framework for GPU-friendly implementations of tree algorithms -- such as kNN and FoF -- in jax (with a CUDA backend)",
+    "language": "Jupyter Notebook",
+    "stars": 0,
+    "url": "https://github.com/dforero0896/jztree",
+    "updated": "2026-12-10T11:19:02Z",
+    "owner": "dforero0896",
+    "isOwn": true,
+    "isFork": true,
+    "parent": null
+  },
+  {
     "name": "cosmic_web_explorer",
     "description": "A real-time, WebGPU-accelerated simulation of the Large-Scale Structure of the Universe. Visualize the evolution of cosmic filaments and voids from z=10 to the present day, powered by 2LPT and quasi-N-body dynamics directly in your browser.",
     "language": "JavaScript",
@@ -892,17 +904,6 @@
     "stars": 0,
     "url": "https://github.com/numba/numba",
     "owner": "numba",
-    "isOwn": false,
-    "isFork": false,
-    "commits": 1
-  },
-  {
-    "name": "desi-y1-kp45",
-    "description": "Repository for KP4 and KP5",
-    "language": "Other",
-    "stars": 0,
-    "url": "https://github.com/cosmodesi/desi-y1-kp45",
-    "owner": "cosmodesi",
     "isOwn": false,
     "isFork": false,
     "commits": 1
