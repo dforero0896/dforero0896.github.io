@@ -876,17 +876,6 @@
     "parent": null
   },
   {
-    "name": "acm",
-    "description": "",
-    "language": "Other",
-    "stars": 0,
-    "url": "https://github.com/epaillas/acm",
-    "owner": "epaillas",
-    "isOwn": false,
-    "isFork": false,
-    "commits": 3
-  },
-  {
     "name": "desimodel",
     "description": "Code that reads and processes the desimodel data files.",
     "language": "Other",
