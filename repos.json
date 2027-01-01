@@ -876,6 +876,17 @@
     "parent": null
   },
   {
+    "name": "cosmoprimo",
+    "description": "package for primordial cosmology",
+    "language": "Other",
+    "stars": 0,
+    "url": "https://github.com/cosmodesi/cosmoprimo",
+    "owner": "cosmodesi",
+    "isOwn": false,
+    "isFork": false,
+    "commits": 7
+  },
+  {
     "name": "desimodel",
     "description": "Code that reads and processes the desimodel data files.",
     "language": "Other",
